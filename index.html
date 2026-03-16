@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemanth Food Restaurant</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#fff5ec;
+overflow-x:hidden;
+}
+
+.header{
+text-align:center;
+padding:25px;
+font-size:32px;
+font-weight:bold;
+background:#ff6b3d;
+color:white;
+}
+
+/* HERO IMAGE */
+
+.hero{
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:450px;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+top:200px;
+left:80px;
+color:white;
+font-size:30px;
+font-weight:bold;
+}
+
+/* IMAGE SCROLLER */
+
+#container{
+width:100%;
+overflow:hidden;
+margin-top:40px;
+}
+
+#images{
+display:flex;
+gap:20px;
+}
+
+#images img{
+width:350px;
+height:220px;
+border-radius:10px;
+}
+
+/* DETAILS */
+
+.details{
+display:flex;
+gap:20px;
+padding:30px;
+flex-wrap:wrap;
+}
+
+.box{
+flex:1;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+
+.contact{
+margin:20px;
+background:#ff6b3d;
+color:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:black;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+🍴 South Indian Foods....
+</div>
+
+<div class="hero">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+
+<div class="hero-text">
+
+Welcome to South Indian Foods<br><br>
+
+Fresh Food • Best Taste • Fast Service
+
+</div>
+
+</div>
+
+<div id="container">
+
+<div id="images">
+
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+</div>
+
+</div>
+
+<div class="details">
+
+<div class="box">
+
+<h3>🏢 Company Details</h3>
+
+<p>
+South Indian FoodsPvt Ltd<br>
+Started in 2020<br>
+1000+ Happy Customers
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>🍽️ Our Special</h3>
+
+<p>
+Hyderabadi Biryani<br>
+Cheese Pizza<br>
+Chicken Burger<br>
+Tandoori Chicken
+</p>
+
+</div>
+
+</div>
+
+<div class="details">
+
+<div class="box">
+
+<h3>📍 Address</h3>
+
+<p>
+MG Road<br>
+Near Bus Stand<br>
+Vijayawada
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>🕒 Opening Time</h3>
+
+<p>
+Monday - Sunday<br>
+10:00 AM - 11:00 PM
+</p>
+
+</div>
+
+</div>
+
+<div class="contact">
+
+<h2>📞 Contact Us</h2>
+
+<p>
+Phone : 9876543210<br>
+Email : SouthIndianFoods@gmail.com
+</p>
+
+</div>
+
+<footer>
+
+© 2026 South Indian Foods | All Rights Reserved
+
+</footer>
+
+<script>
+
+let pos = 0;
+let image = document.getElementById("images");
+
+image.innerHTML += image.innerHTML;
+
+function move(){
+
+pos += 2;
+
+if(pos >= image.scrollWidth/2){
+pos = 0;
+}
+
+image.style.transform = "translateX(-"+pos+"px)";
+
+}
+
+setInterval(move,20);
+
+</script>
+
+</body>
+</html>
